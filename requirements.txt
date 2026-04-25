@@ -1,0 +1,10 @@
+# JobFlow Tracker — Python 3.10+
+python-dotenv>=1.0.0
+google-api-python-client>=2.120.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-genai>=1.0.0
+APScheduler>=3.10.4
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.0.0
